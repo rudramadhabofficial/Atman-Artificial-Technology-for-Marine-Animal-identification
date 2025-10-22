@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "461980976073",
+    "project_id": "fish-classifier-app",
+    "storage_bucket": "fish-classifier-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461980976073:android:9b41651474a2bcc1d09e18",
+        "android_client_info": {
+          "package_name": "com.rudra.atman"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9QqWrfy8qbYnlBjbQ2JNMkZryFnM-Pps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
